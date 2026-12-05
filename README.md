@@ -1,4 +1,5 @@
 # Math Kingdom 2D
+ITCH link - https://yvvvvvv.itch.io/mathkingdom2d
 
 Unity 6000.0.38f1. Open this folder in Unity Hub. Wait for package import and automatic Main scene creation. If needed choose **Assignment > Generate Main Scene**, open `Assets/Scenes/Main.unity`, and press Play. If Unity asks to restart for Input System activation, accept.
 
