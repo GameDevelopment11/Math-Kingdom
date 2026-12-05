@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-05 11:19:20Z" end-time="2026-12-05 11:19:50Z" duration="29.916664">
+  <test-suite type="TestSuite" id="1007" name="MathKingdom_Assignment7_2D" fullname="MathKingdom_Assignment7_2D" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-05 11:19:20Z" end-time="2026-12-05 11:19:50Z" duration="29.916664" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1004" name="Kingdom.PlayTests.dll" fullname="/Users/frankelfamily/Downloads/MathKingdom_Assignment7_2D/Library/ScriptAssemblies/Kingdom.PlayTests.dll" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-05 11:19:20Z" end-time="2026-12-05 11:19:50Z" duration="29.908161" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="34681" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="BotPlayTests" fullname="BotPlayTests" classname="BotPlayTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-05 11:19:20Z" end-time="2026-12-05 11:19:50Z" duration="29.902984" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1003" name="AdvancedBot" fullname="BotPlayTests.AdvancedBot" methodname="AdvancedBot" classname="BotPlayTests" runstate="Runnable" seed="308624041" result="Passed" start-time="2026-12-05 11:19:20Z" end-time="2026-12-05 11:19:35Z" duration="15.070929" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[BOT_PHYSICS,advanced,Tutorial - First Gate,Lost,0,4.60,1
+BOT_PHYSICS,advanced,Easy - Meadow,Lost,0,4.54,1
+BOT_PHYSICS,advanced,Medium - Storm Bridge,Lost,3,4.13,2
+BOT_PHYSICS,advanced,Hard - Citadel,Lost,0,1.70,1
+]]></output>
+        </test-case>
+        <test-case id="1002" name="SimpleBot" fullname="BotPlayTests.SimpleBot" methodname="SimpleBot" classname="BotPlayTests" runstate="Runnable" seed="1911141367" result="Passed" start-time="2026-12-05 11:19:35Z" end-time="2026-12-05 11:19:50Z" duration="14.811203" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[BOT_PHYSICS,simple,Tutorial - First Gate,Lost,0,4.50,1
+BOT_PHYSICS,simple,Easy - Meadow,Lost,0,4.50,1
+BOT_PHYSICS,simple,Medium - Storm Bridge,Lost,0,4.13,1
+BOT_PHYSICS,simple,Hard - Citadel,Lost,0,1.65,1
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

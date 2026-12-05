@@ -1,48 +1,45 @@
-# Math-Kingdom
+# Math Kingdom 2D
 
-# Math Kingdom
-
-**Tagline:** Solve equations, defend your kingdom, and become a mathematical hero!
-
-## Game Description
-
-Math Kingdom is a 2D educational strategy and adventure game in which players defend a fantasy kingdom against invading monsters by solving mathematical challenges.
-
-The player acts as the kingdom's commander, building defenses, recruiting units, and unlocking magical abilities using mathematical knowledge.
-
-As the game progresses, challenges become more difficult, introducing arithmetic, fractions, equations, and logical reasoning.
+Unity 6000.0.38f1. Open this folder in Unity Hub. Wait for package import and automatic Main scene creation. If needed choose **Assignment > Generate Main Scene**, open `Assets/Scenes/Main.unity`, and press Play. If Unity asks to restart for Input System activation, accept.
 
 ## Gameplay
+Restore the Number Gates by collecting an exact sum. WASD/arrows and Space; on-screen controls are also provided. Menu and Retry are always available. Live Ops changes speed or reloads `Assets/StreamingAssets/liveops.json`.
 
-Players progress through five levels, each representing a different region of the kingdom.
+## Maps
+Tutorial: First Gate (120 seconds, animated guidance); Easy: Meadow (120 seconds); Medium: Storm Bridge (90 seconds, one moving hazard); Hard: Citadel (60 seconds, two moving hazards). All use target 10, with progressively narrower platforms and distractor numbers. The level definitions are editable on the Game Bootstrap Inspector.
 
-To defeat enemies, players must solve mathematical problems. Correct answers generate resources, activate defenses, and strengthen their army.
+## Code map
+- [Controls](Assets/Scripts/Controls.cs#L1-L8)
+- [GameBootstrap](Assets/Scripts/GameBootstrap.cs#L1-L20)
+- [KingdomHUD](Assets/Scripts/KingdomHUD.cs#L1-L16)
+- [LiveConfig](Assets/Scripts/LiveConfig.cs#L1-L14)
+- [MovingHazard](Assets/Scripts/MovingHazard.cs#L1-L3)
+- [NumberRules](Assets/Scripts/NumberRules.cs#L1-L10)
+- [Pickup2D](Assets/Scripts/Pickup2D.cs#L1-L3)
+- [PlatformPlayer](Assets/Scripts/PlatformPlayer.cs#L1-L8)
+- [Pulse](Assets/Scripts/Pulse.cs#L1-L3)
+- [Session](Assets/Scripts/Session.cs#L1-L15)
 
-For example, a player might solve `8 × 7 = 56` to activate an archer tower before an enemy reaches the castle.
+## Tests
+Open Window > General > Test Runner > EditMode > Run All. Tests cover exact sum, subset feasibility and session transitions.
 
-Players must balance mathematical accuracy, resource management, and strategic decisions to protect their kingdom.
+## Build
+Install WebGL Build Support for this Unity version. Switch platform to WebGL in File > Build Profiles, then Assignment > Build WebGL. Zip the contents of WebGLBuild (index.html at the archive root) and upload as an HTML game on itch.io. Keep Assets, Packages and ProjectSettings in GitHub; exclude Library, Temp and builds.
 
-## Target Audience
+## Verification checklist
+- Run the tutorial or terrain for at least 30 seconds.
+- Verify correct and incorrect sums, timeout, retry and menu.
+- Run EditMode tests and check Console for errors.
+- Test each selectable map and WebGL build.
 
-Students aged 10–16 who want to improve their mathematical skills through interactive gameplay.
+Unity execution and WebGL publishing require a local Unity installation; these checks are not claimed as completed.
 
-## Main Features
+## Automated playtesting
 
-- Five progressively challenging levels
-- Mathematical puzzles integrated into combat
-- Resource management and defensive structures
-- Different enemies and mathematical challenges
-- Rewards and progression system
-- Educational hints and feedback
+See [playtest plan](playtest-plan.md). The runtime Session exposes a general-purpose Changed event; tests subscribe to it without runtime dependencies on tests.
 
-## Platform
+- [Balance experiments](Assets/Tests/Editor/BalanceTests.cs): collect-all and exact-subset strategies, 432 modeled trials across four maps, speeds, timers, gaps and distractor counts. Travel is estimated, not physics.
+- [Physical bots](Assets/Tests/PlayMode/BotPlayTests.cs): two keyboard-driven strategies, all four maps, actual collision and session behavior. Failed runs are recorded as observations rather than hidden.
+- [Session events](Assets/Scripts/Session.cs): state and score notifications.
 
-Web browsers on desktop computers.
-
-## Team Members
-
-Solo project — [Yuval Frankel]
-
-## Formal Game Elements
-
-[View Formal Game Elements](formal-elements.md)
+Open Test Runner, run EditMode > Run All, then PlayMode > Run All. Allow several minutes for physical trials. Inspect Console for BALANCE and BOT_PHYSICS records. Do not interpret a passing test as proof that a bot won: the outcome is logged separately. No test results have been fabricated. Existing level settings and gameplay are unchanged.
