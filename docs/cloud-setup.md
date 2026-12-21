@@ -55,6 +55,14 @@ Upload the updated Assets, Packages and ProjectSettings contents to the existing
 - [ ] The same behavior works on the live itch.io WebGL version.
 - [ ] All three human players use distinct accounts and complete the study.
 
+<img width="827" height="437" alt="Screenshot 2026-12-21 at 10 01 29 PM" src="https://github.com/user-attachments/assets/cf64f2fe-f5e7-43b0-bd7e-16db2de6d5dc" />
+
+
+
+<img width="246" height="303" alt="Screenshot 2026-12-21 at 10 03 14 PM" src="https://github.com/user-attachments/assets/ed224302-645d-458e-bd16-448250245c50" />
+
+
+
 Official SDK references:
 - https://docs.unity.com/en-us/authentication/platform-signin/username-password
 - https://docs.unity.com/en-us/cloud-save/get-started
