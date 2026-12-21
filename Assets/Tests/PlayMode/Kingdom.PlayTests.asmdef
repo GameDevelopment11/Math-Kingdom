@@ -1,0 +1,1 @@
+{"name":"Kingdom.PlayTests","references":["Kingdom.Runtime","Unity.InputSystem"],"optionalUnityReferences":["TestAssemblies"]}
