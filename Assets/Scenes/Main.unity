@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1001}
+  - component: {fileID: 1002}
+  m_Layer: 0
+  m_Name: Game Bootstrap
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b21f05b43c75432bb9dc41b9cff2b5ca, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  levels:
+  - name: Tutorial - First Gate
+    target: 10
+    seconds: 120
+    width: 4.5
+    gap: 0.6
+    numbers: 020000000300000005000000
+    hazards: 0
+  - name: Easy - Meadow
+    target: 10
+    seconds: 120
+    width: 4
+    gap: 1
+    numbers: 020000000300000005000000
+    hazards: 0
+  - name: Medium - Storm Bridge
+    target: 10
+    seconds: 90
+    width: 3
+    gap: 1.8
+    numbers: 02000000030000000500000007000000
+    hazards: 1
+  - name: Hard - Citadel
+    target: 10
+    seconds: 60
+    width: 2.2
+    gap: 2.5
+    numbers: 0200000003000000050000000700000008000000
+    hazards: 2
+  ground: {r: 0.24, g: 0.48, b: 0.38, a: 1}
+  gold: {r: 1, g: 0.78, b: 0.22, a: 1}
+  sky: {r: 0.09, g: 0.17, b: 0.27, a: 1}
+  platformHeight: 1.3
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 1001}
