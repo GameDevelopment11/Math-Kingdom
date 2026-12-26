@@ -1,9 +1,0 @@
-{
-  "name": "Kingdom.Runtime",
-  "references": [
-    "Unity.InputSystem",
-    "Unity.Services.Core",
-    "Unity.Services.Authentication",
-    "Unity.Services.CloudSave"
-  ]
-}
